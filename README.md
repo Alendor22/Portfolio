@@ -15,10 +15,9 @@ Open `index.html` in a browser, or serve the repository root with any static web
 
 ## Live site
 
-Primary URL: https://www.alendor.dev  
-The apex domain https://alendor.dev redirects to the primary URL.
+https://alendor.dev
 
-Vercel fallback: https://alendor-swe-portfolio.vercel.app
+The `www.alendor.dev` hostname redirects to the apex domain.
 
 ## Stack
 
