@@ -13,11 +13,12 @@ A responsive, static portfolio site built with semantic HTML, CSS, and lightweig
 
 Open `index.html` in a browser, or serve the repository root with any static web server.
 
-## Deploy
+## Live site
 
-The site is configured as a static root deployment on Vercel. The production site is available at:
+Primary URL: https://www.alendor.dev  
+The apex domain https://alendor.dev redirects to the primary URL.
 
-https://alendor-swe-portfolio.vercel.app
+Vercel fallback: https://alendor-swe-portfolio.vercel.app
 
 ## Stack
 
