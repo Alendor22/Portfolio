@@ -1,24 +1,32 @@
 # Alendor — Full-Stack Software Engineer Portfolio
 
-A responsive, static portfolio site built with semantic HTML, CSS, and lightweight JavaScript.
+A responsive portfolio built with React, TypeScript, and Vite. The site includes selected projects, technical skills, experience, and contact links.
 
-## Sections
+## Local development
 
-- Selected projects with live and source links
-- Technical skills across frontend, backend, data, and delivery
-- Software engineering training and project experience
-- Contact information
+Use Node.js 20.19+ or 22.12+ and npm.
 
-## Run locally
+```sh
+npm ci
+npm run dev
+```
 
-Open `index.html` in a browser, or serve the repository root with any static web server.
+Open the local URL printed by Vite.
 
-## Live site
+## Verification
 
-https://alendor.dev
+```sh
+npm run typecheck
+npm test
+npm run build
+npm run preview
+```
 
-The `www.alendor.dev` hostname redirects to the apex domain.
+The production build is written to `dist/`. Deploy on Vercel with the Vite preset, `npm run build` as the build command, and `dist` as the output directory. The canonical URL is https://alendor.dev/.
 
-## Stack
+## Structure
 
-HTML · CSS · JavaScript · Vercel
+- `src/components/` contains the page sections and reusable UI.
+- `src/data/portfolio.ts` contains project links, skills, and experience.
+- `src/styles/portfolio.css` contains responsive styles.
+- `tests/` covers section rendering and navigation behavior.
